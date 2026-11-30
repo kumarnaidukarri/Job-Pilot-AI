@@ -1,721 +1,454 @@
 ats,name,slug,india_jobs,total_jobs
-lever,Paytm Payments Services,paytmpayments,480,1116
-lever,Jobgether,jobgether,311,3863
-lever,Paytm,paytm,176,199
-lever,Brillio,brillio-2,164,219
-ashby,LILT (Production),lilt-production,158,453
-greenhouse,Capco,capco,141,709
-greenhouse,okta,okta,102,373
-greenhouse,Zscaler,zscaler,101,387
-greenhouse,WPP,wpp,84,211
-greenhouse,Databricks,databricks,76,895
-greenhouse,mongodb,mongodb,70,417
-greenhouse,Everpure,purestorage,65,401
-lever,HighLevel,gohighlevel,65,90
-ashby,Tekion,tekion,65,92
-lever,AHEAD,thinkahead,60,124
-lever,Welo Global,weloglobal,60,462
-greenhouse,WPP Media,wppmedia,58,764
+lever,Paytm Payments Services,paytmpayments,491,1151
+lever,Paytm,paytm,177,198
+lever,Brillio,brillio-2,164,212
+lever,Jobgether,jobgether,164,3419
+ashby,LILT (Production),lilt-production,158,455
+greenhouse,Capco,capco,142,712
+greenhouse,Zscaler,zscaler,102,385
+greenhouse,WPP,wpp,77,203
+lever,Welo Global,weloglobal,69,477
+lever,HighLevel,gohighlevel,68,96
+lever,Meesho,meesho,63,63
+greenhouse,WPP Media,wppmedia,60,759
+ashby,Tekion,tekion,57,84
+lever,AHEAD,thinkahead,55,120
 lever,Weekday,weekdayworks,54,60
 greenhouse,Invisible Agency,agency,51,827
-greenhouse,Insurity India,insurityindia,50,50
-lever,Meesho,meesho,47,47
-greenhouse,InMobi,inmobi,46,75
-greenhouse,OLIVER Agency - APAC,oliverseapac,44,61
-greenhouse,Stripe,stripe,44,778
-greenhouse,VML Enterprise Solutions,vmlenterprisesolutions,43,119
-greenhouse,Emergent Labs,emergentlabsinc,42,48
-greenhouse,Rubrik Job Board,rubrik,42,208
-ashby,Sarvam,sarvam,42,42
-greenhouse,Sigmoid,sigmoid,42,47
-greenhouse,Ethos Life,ethoslife,41,75
-greenhouse,HighRadius,highradius,41,64
-greenhouse,Instawork,instawork,40,56
-greenhouse,Point72,point72,40,202
-lever,Hevo Data,hevodata,39,40
-lever,Extreme Networks,extremenetworks,38,71
+greenhouse,VML Enterprise Solutions,vmlenterprisesolutions,43,115
+lever,Hevo Data,hevodata,41,42
+lever,Beghou Consulting,beghouconsulting,38,55
 lever,Omni Design Technologies,omnidesigntech,38,56
-lever,Beghou Consulting,beghouconsulting,37,54
-greenhouse,Coupang,coupang,36,681
-greenhouse,Anaplan,anaplan,34,123
-greenhouse,Ensono,ensono,34,78
-ashby,NETGEAR,netgear,34,56
-greenhouse,Fictiv,fictiv,33,100
-greenhouse,payoneer,payoneer,33,101
-ashby,Riveron,riveron,33,60
-greenhouse,GLG,gersonlehrmangroup,32,123
-greenhouse,ICG Medical,icgmedical,32,52
-ashby,OpenGov,opengov,32,89
-greenhouse,Zenoti,zenoti,32,54
-ashby,Atlys,atlys,31,33
-greenhouse,Careers at Tide,tide,31,84
-greenhouse,Cohere Health,coherehealth,31,63
-greenhouse,GitLab,gitlab,31,246
-greenhouse,PubMatic,pubmatic,31,78
-greenhouse,Flix,flix,29,186
-lever,Zeta,zeta,29,33
-lever,Lingaro,lingarogroup,28,73
-greenhouse,Valtech,valtech,28,132
-greenhouse,SonicWall,sonicwall,27,40
-lever,TSMG,tsmg,27,4499
-lever,TTEC Digital,ttecdigital,27,61
-greenhouse,Zinnov,zinnov,27,28
-greenhouse,AlphaSense,alphasense,26,169
-ashby,Airbound,airbound,25,25
+lever,Extreme Networks,extremenetworks,37,70
+greenhouse,Coupang,coupang,36,667
+greenhouse,Ensono,ensono,35,78
+ashby,Sarvam,sarvam,35,35
+greenhouse,Anaplan,anaplan,34,134
+lever,Zeta,zeta,34,38
+ashby,NETGEAR,netgear,32,52
+ashby,Riveron,riveron,31,59
+ashby,Atlys,atlys,30,32
+lever,Lingaro,lingarogroup,30,75
+ashby,OpenGov,opengov,30,90
+greenhouse,Valtech,valtech,29,129
+greenhouse,Zenoti,zenoti,29,49
+greenhouse,Zinnov,zinnov,28,29
+lever,Sprinto,Sprinto,27,29
+lever,TSMG,tsmg,27,4502
+lever,TTEC Digital,ttecdigital,27,57
+greenhouse,AlphaSense,alphasense,26,165
+greenhouse,Burson,bursonglobalcareers,26,191
+greenhouse,Castrol,castrol,26,121
+greenhouse,Celonis,celonis,26,256
+lever,Dozee,dozee,26,32
 greenhouse,AlphaSense India,alphasenseindia,25,25
-ashby,Bjak,bjakcareer,25,1610
-greenhouse,Burson,bursonglobalcareers,25,197
-greenhouse,Energy Exemplar,energyexemplarllc,25,45
-greenhouse,kaseya,kaseya,25,95
-greenhouse,konradgroup,konradgroup,25,106
-greenhouse,Razorpay Software Private Limited,razorpaysoftwareprivatelimited,25,29
-lever,Sprinto,Sprinto,25,27
+lever,Veeva Systems,veeva,25,865
+ashby,Airbound,airbound,24,24
+ashby,Bjak,bjakcareer,24,1581
 lever,Drivetrain,drivetrain,24,37
-lever,Highstreet,highstreetit,24,38
+lever,Highstreet,highstreetit,24,40
 lever,Mactores,mactores,24,27
-greenhouse,Netradyne,netradyne,24,39
-greenhouse,Smartsheet,smartsheet,24,72
-ashby,SurveyMonkey,surveymonkey,24,38
-lever,Veeva Systems,veeva,24,860
-greenhouse,Mitsogo Inc,mitsogoinc,23,39
-lever,Wing Assistant,getwingapp,23,391
-greenhouse,Addepar,addepar1,22,120
-greenhouse,Castrol,castrol,22,125
-greenhouse,Celonis,celonis,22,262
-greenhouse,Fivetran,fivetran,22,196
-greenhouse,Fresh Prints,freshprints,22,35
-greenhouse,Guidepoint,guidepoint,22,108
+ashby,SurveyMonkey,surveymonkey,24,45
+lever,Wing Assistant,getwingapp,23,387
 ashby,Kandou AI,kandou-ai,22,42
-lever,"Onit, Inc.",onit,22,30
-greenhouse,OpenFX,openfx,22,42
-lever,Portage Point Partners,portagepointpartners,22,48
-lever,Saviynt,saviynt,22,59
-greenhouse,Squarepoint Capital,squarepointcapital,22,87
-ashby,G2,g2,21,46
-greenhouse,Pico,picoquantitativetrading,21,47
-greenhouse,Redwood Software,redwoodsoftware,21,45
-greenhouse,Arcana Analytics,arcanaanalytics,20,30
-greenhouse,Five9,five9,20,84
-greenhouse,Graphcore,graphcore,20,190
-greenhouse,Konovo,konovo,20,29
-greenhouse,Landor,landor,20,58
-ashby,Lumilens,lumilens,20,158
-greenhouse,Truveta,truveta,20,35
-lever,Dun & Bradstreet,dnb,19,82
-lever,Keyloop,keyloop,19,58
-greenhouse,netskope,netskope,19,124
-greenhouse,Syndigo,syndigo,19,37
-greenhouse,Bottomline,bottomlinetechnologies,18,47
-lever,cargo-partner,cargo-partner,18,85
-greenhouse,"Connor, Clark & Lunn Financial Group Ltd.",cclfg,18,71
-lever,Dozee,dozee,18,22
-greenhouse,eClinical Solutions,eclinicalsolutions,18,28
-greenhouse,Glean,gleanwork,18,129
-greenhouse,Spaulding Ridge,spauldingridge,18,36
+lever,Saviynt,saviynt,22,67
+greenhouse,Addepar,addepar1,21,119
+lever,Dun & Bradstreet,dnb,20,93
+ashby,Lumilens,lumilens,20,161
+lever,"Onit, Inc.",onit,20,30
+greenhouse,Arcana Analytics,arcanaanalytics,19,29
+ashby,G2,g2,19,44
+ashby,OakNorth,oaknorth,19,37
+lever,Portage Point Partners,portagepointpartners,19,46
+greenhouse,Truveta,truveta,19,34
+greenhouse,Xometry,xometry,19,266
 greenhouse,WIN Home Inspection,winhomeinspection,18,20
-greenhouse,Xometry,xometry,18,252
-greenhouse,DeepIntent,deepintent,17,24
-greenhouse,livecareer,livecareer,17,26
-greenhouse,Quince,quince,17,148
-ashby,Sophos,sophos,17,70
+greenhouse,Astera Labs,asteralabs,17,180
+greenhouse,Avathon,avathon,17,55
+ashby,Inovalon,inovalon,17,47
 lever,Acceldata,acceldata,16,41
-greenhouse,Arcesium LLC,arcesiumllc,16,45
-greenhouse,AST SpaceMobile,astspacemobile,16,277
-greenhouse,Avathon,avathon,16,55
+greenhouse,Arcesium LLC,arcesiumllc,16,44
+greenhouse,AST SpaceMobile,astspacemobile,16,273
 greenhouse,Bitwarden,bitwarden,16,40
+greenhouse,Bottomline,bottomlinetechnologies,16,45
 ashby,Bureau,bureau,16,17
-greenhouse,Cognite - AI for Industry,cognite,16,64
-ashby,DDN,ddn,16,82
-greenhouse,EnCharge AI,enchargeai36,16,27
-greenhouse,GHX,globalhealthcareexchangeinc,16,31
-greenhouse,HackerRank Careers,hackerrank,16,31
-greenhouse,Karya,karya,16,16
+greenhouse,Elastic,elastic,16,374
+lever,JumpCloud,jumpcloud,16,34
 lever,Level AI,levelai,16,19
-lever,Mindtickle,mindtickle,16,19
-ashby,Nightfall AI,nightfall-ai,16,26
-ashby,OakNorth,oaknorth,16,33
-greenhouse,onetrust,onetrust,16,84
-lever,Safe Security,safe,16,21
+lever,Mindtickle,mindtickle,16,17
 lever,Stable Money,stable-money1,16,16
-greenhouse,Truecaller,truecaller,16,34
-greenhouse,Veeam Software,veeamsoftware,16,201
+greenhouse,Twilio,twilio,16,114
+greenhouse,Veeam Software,veeamsoftware,16,209
 lever,Warner Music Inc.,wmg,16,31
-greenhouse,Astera Labs,asteralabs,15,175
-greenhouse,Backbase,workatbackbase,15,60
-greenhouse,DigitalOcean,digitalocean98,15,132
-ashby,Ema,ema,15,39
-greenhouse,Galaxy,galaxydigitalservices,15,57
-greenhouse,IMC,imc,15,151
-ashby,Inovalon,inovalon,15,43
-lever,ION Group,ion,15,100
-greenhouse,orioninnovation,orioninnovation,15,72
-greenhouse,Third Bridge,thirdbridge,15,146
-greenhouse,Twilio,twilio,15,109
-greenhouse,Zocdoc,zocdoc,15,66
-greenhouse,Agoda,agoda,14,342
-greenhouse,Appian Corporation,appian,14,159
-greenhouse,Axi,axicorpfinancialservicesptyltd,14,30
-greenhouse,CloudSEK,cloudsek,14,19
-greenhouse,Elastic,elastic,14,382
-greenhouse,"Ethernovia, Inc.",ethernovia,14,30
-lever,Fam,fampay,14,14
-greenhouse,Glance,glance,14,26
-greenhouse,Harness,harnessinc,14,66
-greenhouse,JazzX AI,jazzx-ai,14,22
-lever,JumpCloud,jumpcloud,14,32
+greenhouse,Axi,axicorpfinancialservicesptyltd,15,31
+lever,cargo-partner,cargo-partner,15,80
+ashby,Ema,ema,15,38
+lever,ION Group,ion,15,102
+lever,Keyloop,keyloop,15,52
+ashby,Nightfall AI,nightfall-ai,15,24
+lever,Nium,nium,15,37
+lever,Safe Security,safe,15,20
+ashby,Sophos,sophos,15,75
+greenhouse,Zinnia,zinnia,15,25
+greenhouse,Agoda,agoda,14,327
+greenhouse,Appian Corporation,appian,14,158
+ashby,CertifyOS,certifyos,14,23
+ashby,Handshake,handshake,14,69
 lever,LinkedIn Partner Sandbox - RSC testing,linkedin,14,23
-greenhouse,"NeuraFlash, Part of Accenture",neuraflash,14,70
-lever,Nium,nium,14,31
-greenhouse,Omnicom Media,mediabrands,14,216
-ashby,Skylo Technologies,skylo,14,31
-ashby,Arrive,arrive,13,69
-ashby,ClickHouse,clickhouse,13,205
-greenhouse,"Crunchyroll, LLC",crunchyroll,13,99
-lever,Endpoint Clinical,endpointclinical,13,24
-greenhouse,G-P,globalizationpartners,13,69
-ashby,Handshake,handshake,13,71
+ashby,SigNoz,signoz,14,15
+ashby,UiPath,uipath,14,107
+ashby,UptimeAI,uptimeai,14,32
+greenhouse,Zocdoc,zocdoc,14,60
+greenhouse,Backbase,workatbackbase,13,56
+ashby,DDN,ddn,13,82
+lever,Endpoint Clinical,endpointclinical,13,22
+lever,Fam,fampay,13,13
 ashby,Level AI,level-ai,13,16
-greenhouse,NICE,nice,13,115
-greenhouse,NK Securities Research,nksecuritiesresearch,13,15
-lever,Perforce,perforce,13,19
-ashby,Plotline,plotlineso,13,18
-greenhouse,Precision Medicine Group,precisionmedicinegroup,13,134
-greenhouse,Sumo Logic,sumologic,13,26
-greenhouse,Zinnia,zinnia,13,22
-greenhouse,‎ConnectWise,connectwise,13,46
-greenhouse,Airbnb,airbnb,12,203
-ashby,CertifyOS,certifyos,12,21
-greenhouse,dunnhumby,dunnhumby,12,57
-lever,Entrata,entrata,12,29
+ashby,OpenAI,openai,13,877
+greenhouse,Truecaller,truecaller,13,33
+ashby,Vultr,vultr,13,84
+greenhouse,"AiDASH, Inc.",aidashinc,12,22
+greenhouse,BitGo,bitgo,12,60
+ashby,ClickHouse,clickhouse,12,210
 ashby,Human Archive,humanarchive,12,22
-ashby,Kong,kong,12,126
-greenhouse,Nasuni,nasuni,12,21
 ashby,Netspend,netspend-careers-page,12,19
-ashby,Nivoda,nivoda,12,29
+lever,Neuron 7,neuron7,12,20
+ashby,Nivoda,nivoda,12,31
 ashby,PAR Technology,par technology,12,34
-greenhouse,Particle41,particle41llc,12,23
 ashby,"Plane Software, Inc.",plane,12,35
-greenhouse,Prodigal,prodigal,12,13
-greenhouse,Scopely,scopely,12,172
-ashby,SigNoz,signoz,12,13
-ashby,Snowflake,snowflake,12,374
-greenhouse,Study.com C,studycontractors,12,35
-ashby,UiPath,uipath,12,110
-lever,ValGenesis,valgenesis,12,13
+ashby,Plotline,plotlineso,12,17
+ashby,Skylo Technologies,skylo,12,30
+ashby,Snowflake,snowflake,12,380
 lever,100MS,100ms,11,11
-greenhouse,Abnormal,abnormalsecurity,11,85
+greenhouse,6sense,6sense,11,36
 greenhouse,Acurus Solutions Private Limited,acurussolutions,11,11
-greenhouse,"AiDASH, Inc.",aidashinc,11,21
-ashby,Airwallex,airwallex,11,496
-greenhouse,Blink Health,blinkhealth,11,65
-greenhouse,ChargePoint,chargepoint,11,42
-lever,Cin7,cin7,11,16
-greenhouse,Clearwater,clearwater,11,15
-lever,Distro,distro,11,247
-greenhouse,DoorDash India,doordashindia,11,11
+greenhouse,Airbnb,airbnb,11,199
+ashby,Airwallex,airwallex,11,503
+greenhouse,ArchLynk,archlynkllc,11,20
+ashby,Arrive,arrive,11,67
+greenhouse,Blink Health,blinkhealth,11,63
+lever,Cin7,cin7,11,17
+greenhouse,"Couchbase, Inc.",couchbaseinc,11,19
+lever,Distro,distro,11,254
 lever,GALE,galepartners,11,11
-ashby,Gen Digital Inc.,gen-digital,11,93
-greenhouse,Graviton Research Capital LLP,gravitonresearchcapital,11,20
-lever,Kobie Marketing,kobie,11,31
-ashby,Litmus,litmus,11,34
+ashby,Gen Digital Inc.,gen-digital,11,88
+greenhouse,Inizio Ignite,ashfieldadvisory,11,19
+lever,Kobie Marketing,kobie,11,30
+ashby,Kong,kong,11,121
+ashby,Litmus,litmus,11,33
 ashby,Lyric,lyric,11,20
-greenhouse,Nebius,nebius,11,367
-greenhouse,New Era Technology,neweratech,11,68
-ashby,Outmarket AI,outmarket,11,21
-greenhouse,phData,phdata,11,47
-lever,RWS TrainAI,rws,11,147
-greenhouse,Skild AI,skildai-careers,11,58
-lever,Smart Working Solutions,smart-working-solutions,11,19
-greenhouse,Speechify,speechify,11,738
-ashby,Vultr,vultr,11,78
-greenhouse,Zynga,zyngacareers,11,41
+lever,Perforce,perforce,11,17
+lever,RWS TrainAI,rws,11,145
+greenhouse,Twin Health,twinhealth,11,40
+lever,ValGenesis,valgenesis,11,12
+greenhouse,66degrees,66degrees,10,19
+greenhouse,Abnormal,abnormalsecurity,10,83
 ashby,AiPrise,aiprise,10,19
-greenhouse,Amtech Software,amtechsoftware,10,11
-greenhouse,ArchLynk,archlynkllc,10,19
+greenhouse,Amtech Software,amtechsoftware,10,13
 lever,Balbix,balbix,10,11
-lever,BPM LLP,bpmcpa,10,52
-greenhouse,Cleo (India),cleoindia,10,14
-lever,"Coupa Software, Inc.",coupa,10,42
-lever,CRED,cred,10,11
-greenhouse,Druva,druva,10,29
-ashby,ElevenLabs,elevenlabs,10,122
-greenhouse,Endor Labs,endorlabs,10,42
-ashby,Glomopay,glomo,10,10
-greenhouse,Inizio Ignite,ashfieldadvisory,10,18
-greenhouse,invoicecloud,invoicecloud,10,20
-ashby,Juniper Square,junipersquare,10,56
-greenhouse,litmos,litmos,10,11
-greenhouse,logicmonitor,logicmonitor,10,46
+ashby,Certa,certa,10,15
+greenhouse,Druva,druva,10,24
+lever,Entrata,entrata,10,27
 greenhouse,Madison Logic,madisonlogicinc,10,12
-greenhouse,Modulr,modulrfinance,10,19
-greenhouse,Monster Energy APAC,monsterenergyapac,10,26
-lever,Neuron 7,neuron7,10,18
-greenhouse,NewRocket,highmetric,10,44
-ashby,OpenAI,openai,10,852
-greenhouse,PayPay India,pay2dc,10,10
-greenhouse,Shubhashray Housing India,shubhashrayhousingcareers,10,10
-lever,ShyftLabs,shyftlabs,10,28
-greenhouse,StockX,stockx,10,29
-greenhouse,Tech Holding,techholding,10,23
+ashby,Outmarket AI,outmarket,10,20
+lever,Parallel Wireless,parallelwireless,10,55
+lever,Pattern,pattern,10,87
+lever,PDI Technologies,pditechnologies,10,32
 ashby,The Flex,the-flex,10,21
-greenhouse,YipitData (Alternative),yipitdatajobs,10,39
 lever,Zeeco,zeeco,10,114
-greenhouse,6sense,6sense,9,35
-greenhouse,AQR,aqr,9,41
-ashby,Certa,certa,9,12
-greenhouse,Commvault,commvault,9,56
-greenhouse,Convera,convera,9,49
-ashby,Coram AI,coram-ai,9,44
-greenhouse,"Couchbase, Inc.",couchbaseinc,9,17
+greenhouse,AQR,aqr,9,44
+ashby,Bolna AI,bolna,9,9
+lever,BPM LLP,bpmcpa,9,49
+greenhouse,ChargePoint,chargepoint,9,38
+greenhouse,Conviva,conviva,9,19
+lever,"Coupa Software, Inc.",coupa,9,40
+lever,CRED,cred,9,10
 ashby,Cyberhaven,cyberhaven,9,37
-greenhouse,Datadog,datadog,9,382
-greenhouse,Frazier & Deeter,frazierdeeter,9,44
-greenhouse,Goken,gokenamericallc,9,26
-greenhouse,Gruve,gruve,9,15
-greenhouse,iCapital,icapitalnetwork,9,235
-greenhouse,Inizio Ignite | Putnam,putnamassociatesllc,9,16
+ashby,HRS,hrs,9,19
+ashby,Juniper Square,junipersquare,9,49
 ashby,Kantiv (formerly Joist AI),kantiv,9,11
 ashby,Metaforms,metaforms,9,9
-greenhouse,OneSpan,onespan,9,30
-lever,Parallel Wireless,parallelwireless,9,52
-lever,Pattern,pattern,9,88
-greenhouse,pfm,pfm,9,89
 ashby,Pramaana Labs,pramaana-labs,9,19
-greenhouse,YipitData,yipitdata,9,42
+lever,Resilinc,resilinc,9,14
+lever,ShyftLabs,shyftlabs,9,26
+greenhouse,Voy,voy,9,75
 lever,Zimperium,zimperium,9,20
-greenhouse,66degrees,66degrees,8,16
-lever,"Aeva, Inc.",aeva,8,46
-lever,Aleph,aleph,8,171
-ashby,Amperos,amperos,8,20
-ashby,Aspora,aspora,8,13
+greenhouse,Zynga,zyngacareers,9,39
+lever,"Aeva, Inc.",aeva,8,50
+lever,Aleph,aleph,8,178
+ashby,Amperos,amperos,8,21
 greenhouse,Baya Systems,bayasystems,8,25
-greenhouse,Billtrust,billtrust1,8,8
-greenhouse,BitGo,bitgo,8,59
 greenhouse,Britive,britive,8,14
-greenhouse,Codal,codalinc,8,22
+ashby,Coram AI,coram-ai,8,41
 greenhouse,"Definitive Healthcare, India",definitivehcindia,8,8
-greenhouse,Fanatics Commerce,fanaticscommerce,8,206
-greenhouse,Groww,groww,8,8
-lever,Gushwork,gushwork,8,12
-ashby,Harvey,harvey,8,390
-ashby,HRS,hrs,8,25
-greenhouse,Legion,legion,8,22
-lever,PayJoy,payjoy,8,82
-greenhouse,Plume,plume,8,22
-lever,Resilinc,resilinc,8,13
+ashby,Harvey,harvey,8,387
 ashby,Sanctuary,sanctuary,8,9
+ashby,SiteMinder,siteminder,8,37
 ashby,SPAN,span,8,31
-greenhouse,Twin Health,twinhealth,8,38
-lever,Universal Electronics Inc.,uei,8,15
+lever,Universal Electronics Inc.,uei,8,16
 ashby,Wisdom AI,wisdom-ai,8,20
-greenhouse,WorldQuant,worldquant,8,80
-greenhouse,AirTrunk,airtrunk,7,72
-ashby,Allwyn Corp,allwyn-corp,7,10
+greenhouse,YipitData,yipitdata,8,43
+greenhouse,AirTrunk,airtrunk,7,68
+greenhouse,Anthropic,anthropic,7,634
 ashby,Anuvaya Labs,anuvaya,7,11
-greenhouse,AppViewX,appviewx,7,14
-greenhouse,Artefact,artefact,7,150
-lever,Brevo,brevo,7,23
+greenhouse,AppViewX,appviewx,7,18
+ashby,Aspora,aspora,7,11
+greenhouse,Billtrust,billtrust1,7,7
 ashby,"Cardboard, Inc",cardboard,7,7
-ashby,Cerebras Systems,cerebras,7,132
-greenhouse,CommerceIQ,commerceiq,7,13
+ashby,Cerebras Systems,cerebras,7,134
 greenhouse,Contentstack,contentstack,7,12
-lever,ConverseNow.ai,ConverseNow,7,8
-greenhouse,Conviva,conviva,7,17
-greenhouse,Enterpret,enterpret,7,14
-greenhouse,Greenland Investment Management,greenlandinvestmentmanagement,7,7
+greenhouse,Datadog,datadog,7,392
+ashby,ElevenLabs,elevenlabs,7,107
+lever,Gushwork,gushwork,7,11
 lever,Merkle Science,merklescience,7,25
-greenhouse,Motive,gomotive,7,189
-greenhouse,netbrain,netbrain,7,29
-lever,PDI Technologies,pditechnologies,7,26
-lever,Portcast,portcast,7,9
-greenhouse,RhythmX AI,rhythmx-ai,7,7
-greenhouse,Sauce Labs Inc.,saucelabs,7,12
-greenhouse,Schrödinger,schrdinger,7,35
-greenhouse,Soho House & Co.,sohohouseco,7,260
-greenhouse,Sony Music Global Job Board,sonymusicentertainment,7,126
-greenhouse,StarRez,starrez,7,11
-greenhouse,Teach For All,teachforall,7,10
+lever,Spreetail,spreetail,7,39
+lever,Wayground (formerly Quizizz),Wayground,7,10
+greenhouse,WorldQuant,worldquant,7,78
 greenhouse,Zuora,zuora,7,44
-greenhouse,Abacus Insights,abacusinsights,6,18
-greenhouse,Anthropic,anthropic,6,636
-greenhouse,AnyMind Group,adasiaholdings,6,237
+greenhouse,Abacus Insights,abacusinsights,6,16
+lever,Aera Technology,aeratechnology,6,20
+ashby,Allwyn Corp,allwyn-corp,6,10
+greenhouse,AnyMind Group,adasiaholdings,6,236
 greenhouse,Apollo.io,apolloio,6,45
 greenhouse,ArmorCode Inc.,armorcode,6,11
-greenhouse,"Black Duck Software, Inc.",blackduck,6,38
-greenhouse,Blenheim Chalcot India,blenheimchalcotindia,6,6
-ashby,BusPatrol,buspatrol,6,21
-greenhouse,ClearView Healthcare Partners,clearviewhealthcarepartners,6,25
-greenhouse,ClinChoice,clinchoice,6,69
-greenhouse,Deliveroo,deliveroo,6,190
-greenhouse,DevRev,devrev,6,8
-greenhouse,DigiCert,digicert,6,50
-lever,Firework,fireworkhq,6,24
-greenhouse,FIRY,firy,6,24
-greenhouse,HG Insights,hginsights,6,9
-ashby,Hinge Health,hinge-health,6,88
+greenhouse,Aviatrix,aviatrix,6,19
+ashby,Blitzy,blitzy,6,51
+ashby,BusPatrol,buspatrol,6,20
+lever,Cyara,cyara,6,11
+lever,Cyderes,cyderes,6,8
+greenhouse,DigiCert,digicert,6,49
+ashby,FinAgra,finagra,6,7
+lever,FloQast,floqast,6,40
+ashby,Freehand,freehand,6,14
+ashby,Hinge Health,hinge-health,6,82
 ashby,Hire Hangar,hirehangar,6,118
-greenhouse,ivalua,ivalua,6,33
-greenhouse,Jensen Hughes,jensenhughes,6,186
-greenhouse,jfrog,jfrog,6,78
-ashby,Jobs,skyflow,6,16
-ashby,Josys,josys,6,20
-greenhouse,Lincoln International,lincolninternational,6,40
-greenhouse,Metropolis,metropolis,6,89
+greenhouse,Ivanti,a3c41b8b71eff8c4,6,15
+ashby,Jobs,skyflow,6,17
 lever,Model N,modeln,6,11
 lever,Mythic,mythic-ai.com,6,29
-greenhouse,Neo4j,neo4j,6,62
-lever,Netomi,netomi,6,18
-greenhouse,Nexla,nexla,6,8
-greenhouse,OPSWAT,opswat,6,98
-lever,Outreach,outreach,6,17
-ashby,Pebl,pebl,6,40
-greenhouse,Platform Science,platformscience,6,27
-greenhouse,project44,project44,6,15
-lever,Protolabs,protolabs,6,63
-ashby,ScienceLogic,sciencelogic,6,7
-greenhouse,SingleStore,singlestore,6,43
+lever,Protolabs,protolabs,6,69
+ashby,ScienceLogic,sciencelogic,6,6
 ashby,Spector.ai,spector-ai,6,7
-lever,Spreetail,spreetail,6,38
-greenhouse,Starburst,starburst,6,36
-greenhouse,SupplyHouse.com,supplyhouse,6,31
+lever,Tala,tala,6,12
 ashby,Tilt Finance,tilthq,6,25
-greenhouse,Together AI,togetherai,6,76
-greenhouse,Turing,turing,6,31
 lever,Turvo,turvo,6,7
-lever,Wayground (formerly Quizizz),Wayground,6,9
-ashby,3Y Health,3y-health,5,21
-greenhouse,ABACUS,abacus,5,41
+lever,Vendavo,vendavo,6,10
+greenhouse,Yext,yext,6,36
+greenhouse,YipitData (Alternative),yipitdatajobs,6,34
+ashby,3Y Health,3y-health,5,39
 lever,Allata,Allata,5,12
 ashby,Anyscale,anyscale,5,24
-greenhouse,ApexIT,apexit,5,53
+greenhouse,ApexIT,apexit,5,54
 lever,"AppZen, Inc.",appzen,5,15
-ashby,Aptura,aptura,5,40
-greenhouse,Aviatrix,aviatrix,5,16
+ashby,Aptura,aptura,5,41
 greenhouse,Azurity Pharmaceuticals - India,azuritypharmaceuticalsindia,5,5
-ashby,Blitzy,blitzy,5,50
-ashby,Bolna AI,bolna,5,5
+greenhouse,"Black Duck Software, Inc.",blackduck,5,42
+greenhouse,Blenheim Chalcot India,blenheimchalcotindia,5,5
+greenhouse,Bloomreach,bloomreach,5,56
 ashby,Build AI,build-ai,5,29
-lever,CAI,cagents,5,98
-greenhouse,Cialfo,cialfo,5,5
-ashby,CodeRabbit,coderabbit,5,56
+lever,CAI,cagents,5,96
+greenhouse,ClinChoice,clinchoice,5,65
+ashby,CodeRabbit,coderabbit,5,60
 ashby,Collinear AI,collinear-ai,5,17
-greenhouse,Conga,conga,5,38
-greenhouse,Cordance,cordance,5,10
-greenhouse,Coursera,coursera,5,34
-greenhouse,CrashPlan,crashplan,5,5
-ashby,cursor,cursor,5,89
-lever,Cyara,cyara,5,12
-lever,Cyderes,cyderes,5,8
-greenhouse,DriveWealth,drivewealth,5,26
-greenhouse,Easyship,easyship,5,19
-lever,Enveda,enveda,5,11
-greenhouse,Equal Experts,equalexperts,5,17
-ashby,FinAgra,finagra,5,6
-lever,FloQast,floqast,5,37
-ashby,Freehand,freehand,5,14
-greenhouse,Genea,genea,5,12
-greenhouse,Inizio,inizio,5,11
+ashby,CUBE,cube,5,16
+ashby,cursor,cursor,5,87
+greenhouse,DriveWealth,drivewealth,5,28
+lever,e.l.f. Beauty,elfbeauty,5,62
+lever,Egen,egen,5,22
+lever,Enveda,enveda,5,12
+lever,Firework,fireworkhq,5,22
 greenhouse,InnoPhase IoT,innophaseiot,5,15
 ashby,iSpeedToLead,ispeedtolead,5,16
-greenhouse,Janes,janes,5,9
+ashby,Josys,josys,5,19
 lever,Kenko AI,kenko,5,5
-greenhouse,Kulfi Collective,kulficollective,5,5
-lever,Lyra Health,lyrahealth,5,451
-lever,Megaport,megaport,5,64
+lever,Lyra Health,lyrahealth,5,419
+lever,Matillion,matillion,5,18
+lever,Megaport,megaport,5,62
 ashby,Menlo Security,menlosecurity,5,24
-lever,MoonPay,moonpay,5,19
-greenhouse,observeai,observeai,5,10
-lever,Omnidian,omnidian,5,12
-lever,Onehouse,Onehouse,5,11
-greenhouse,Orion Innovation Naukri,orioninnovationnaukri,5,5
+lever,MoonPay,moonpay,5,22
+lever,Netomi,netomi,5,17
+ashby,Neural Concept,neuralconcept,5,41
+lever,Omnidian,omnidian,5,10
+lever,Onehouse,Onehouse,5,12
+ashby,Pebl,pebl,5,37
+lever,Portcast,portcast,5,7
+ashby,Poshmark,poshmark,5,21
 ashby,Pravāh,pravah,5,6
-greenhouse,Precision AQ,precisionaq,5,44
-greenhouse,Qube Research & Technologies,quberesearchandtechnologies,5,205
-greenhouse,Reltio,reltio,5,31
-greenhouse,Sezzle,sezzle,5,228
-ashby,SiteMinder,siteminder,5,32
 lever,Sitetracker,sitetracker,5,7
-greenhouse,South Star Software Private Limited,southstarcareers,5,5
-greenhouse,Suki,suki,5,10
+lever,Smart Working Solutions,smart-working-solutions,5,9
 ashby,Triomics,triomics,5,11
-greenhouse,Vonage,vonage,5,34
-greenhouse,Voy,voy,5,62
-lever,Wahed,wahed.com,5,18
-greenhouse,YugabyteDB,yugabyte,5,21
-lever,Z1 Tech,z1tech,5,11
-ashby,adaption,adaption,4,11
-lever,Aera Technology,aeratechnology,4,18
+greenhouse,Turing,turing,5,31
+greenhouse,Vonage,vonage,5,31
+ashby,Weave,weave,5,30
+greenhouse,ABACUS,abacus,4,41
+ashby,adaption,adaption,4,12
 greenhouse,AKKO,akko,4,8
-ashby,Allica Bank,allica-bank,4,28
 greenhouse,AlphaGrep Securities,alphagrepsecurities,4,12
 ashby,Altimate.ai,altimate,4,6
-greenhouse,AppsFlyer,appsflyer,4,56
-greenhouse,Bloomreach,bloomreach,4,54
-greenhouse,Brandtech+,brandtechplus,4,14
+greenhouse,AppsFlyer,appsflyer,4,49
+ashby,Atlan,atlan,4,8
+greenhouse,Binance,binance,4,223
+lever,Brevo,brevo,4,19
 greenhouse,British Asian Trust,britishasiantrust,4,4
+lever,Cambium Networks,cambiumnetworks,4,4
 ashby,Ciroos,ciroos,4,7
 lever,CLO Virtual Fashion,clovirtualfashion,4,43
-greenhouse,Code and Theory,codeandtheory,4,44
+greenhouse,Code and Theory,codeandtheory,4,47
+ashby,Commure,commure,4,72
 ashby,Composio,composio,4,30
-lever,Cprime,cprime,4,6
+lever,Cprime,cprime,4,7
 ashby,Demandbase,demandbase,4,13
-greenhouse,DISCO,disco,4,34
-lever,Egen,egen,4,21
+lever,DexCare,dexcarehealth,4,4
 lever,Emma – The Sleep Company,emma-sleep,4,73
-greenhouse,Entrupy,entrupy,4,18
-greenhouse,Eudia,eudia,4,11
-greenhouse,FalconX,falconx,4,15
 lever,Findem,findem,4,7
-lever,FireMon,firemon,4,18
-greenhouse,Flexport,flexport,4,212
-greenhouse,Forma.ai,formaaiinc,4,19
-greenhouse,FourKites,fourkites,4,11
-ashby,Gainsight,gainsight,4,20
-greenhouse,GreenWave Radios™,greenwaveradios,4,8
+lever,FireMon,firemon,4,17
+greenhouse,Flexport,flexport,4,207
 ashby,HackerOne,hackerone,4,13
 greenhouse,Inizio Ignite | Research Partnership,researchpartnership,4,14
-greenhouse,Ivanti,a3c41b8b71eff8c4,4,13
-greenhouse,Jumio,jumio,4,17
-greenhouse,KnowBe4,knowbe4,4,58
-greenhouse,Komodo Health,komodohealth,4,20
-ashby,LG Ad Solutions,lgads,4,13
+ashby,LG Ad Solutions,lgads,4,14
 greenhouse,Lynx Analytics,lynxanalytics,4,9
-lever,Matillion,matillion,4,17
-greenhouse,Meltplan,meltplan,4,4
-greenhouse,Mico,micoworks,4,4
-greenhouse,Mitratech,mitratech,4,20
-greenhouse,Mixpanel,mixpanel,4,40
-greenhouse,monks,monks,4,340
-greenhouse,N-iX,nix,4,116
-greenhouse,New Relic,newrelic,4,42
-greenhouse,Oportun,oportun,4,30
-greenhouse,Optiver,optiverus,4,147
-ashby,Poshmark,poshmark,4,21
-greenhouse,Quantium,quantium,4,35
-greenhouse,Quince,quince-careers,4,5
-greenhouse,Recorded Future,recordedfuture,4,57
-greenhouse,"Rhombus Power, Inc.",rhombuspower,4,14
-greenhouse,"ShipBob, Inc.",shipbobinc,4,60
-greenhouse,Simpplr,simpplr,4,5
-ashby,Socure,socure,4,84
-ashby,Solvd,solvd,4,26
-greenhouse,Sourceability,sourceability,4,65
-greenhouse,SpaceX_Global,spacexglobal,4,99
-greenhouse,TEGNA India,tegnaindia,4,4
-ashby,TELUS Digital,telus-digital,4,57
-greenhouse,Tenstorrent,tenstorrent,4,146
-greenhouse,The Knot Worldwide,theknotworldwide,4,33
-greenhouse,Woolpert,woolpert,4,118
-greenhouse,Wrike,wrike,4,69
-greenhouse,Yext,yext,4,29
-greenhouse,Acumen,acumen,3,5
+lever,Outreach,outreach,4,15
+ashby,Solvd,solvd,4,22
+ashby,TELUS Digital,telus-digital,4,54
+lever,Wahed,wahed.com,4,19
+greenhouse,Woolpert,woolpert,4,113
+greenhouse,Wrike,wrike,4,57
+greenhouse,YugabyteDB,yugabyte,4,19
 greenhouse,Aiviq,aiviq,3,5
-ashby,Anyone AI,anyone-ai,3,227
-ashby,APEXX Global,apexx,3,4
-ashby,Applied Intuition,applied,3,333
+ashby,Anyone AI,anyone-ai,3,230
+ashby,Applied Intuition,applied,3,330
+ashby,Architect,architect,3,19
 ashby,Articul8,articul8,3,20
-greenhouse,"Atari, Inc.",atariinc,3,24
-ashby,Atlan,atlan,3,7
+greenhouse,"Atari, Inc.",atariinc,3,22
 ashby,Augrade Inc,augrade,3,6
-greenhouse,Axiad,axiad,3,8
 lever,Azul,azul,3,15
-greenhouse,Binance,binance,3,226
+greenhouse,Brandtech+,brandtechplus,3,17
 ashby,Broccoli AI,broccoli,3,21
 ashby,Bullpen Talent,bullpen-talent,3,10
-greenhouse,CannonDesign,cannondesign,3,129
-ashby,Cognition,cognition,3,108
-ashby,Commure,commure,3,74
-ashby,CUBE,cube,3,13
-ashby,Darkroom,darkroom,3,36
-lever,DexCare,dexcarehealth,3,3
+ashby,Cognition,cognition,3,120
 ashby,Diagrid,diagrid,3,7
-lever,Doxel,doxel,3,16
-greenhouse,Dscout,dscout,3,14
-lever,e.l.f. Beauty,elfbeauty,3,64
-greenhouse,EDB,edb,3,31
-greenhouse,Encora,encora10,3,342
+lever,Doxel,doxel,3,15
+greenhouse,EDB,edb,3,32
+greenhouse,Encora,encora10,3,296
 lever,Energy Recovery,energyrecovery,3,4
-greenhouse,energytec.ai,etec,3,3
-greenhouse,"Envoy Global, Inc.",envoyglobalinc,3,15
-greenhouse,Epic Kids Inc.,epickids,3,12
-greenhouse,Esri,esri,3,478
-greenhouse,FormativGroup,formativgroup,3,23
-greenhouse,Gallup,gallup,3,29
-greenhouse,Gather AI,gatherai,3,6
-greenhouse,GoGuardian,goguardian,3,11
+greenhouse,Esri,esri,3,474
+lever,Factor,factor,3,13
+greenhouse,FormativGroup,formativgroup,3,20
+ashby,Gainsight,gainsight,3,18
 ashby,Gradera Inc.,gradera,3,6
-lever,Greenlight Financial Technology,greenlight,3,15
-greenhouse,Hear.com IN,hearcomin,3,3
-ashby,Hercules,hercules,3,32
-ashby,ICEYE,iceye,3,189
-ashby,ImagineArt,imagineart,3,24
-greenhouse,Instead,instead,3,11
-greenhouse,IonQ,ionq,3,111
-ashby,Jellyfish,jellyfishcareers,3,52
-greenhouse,Kerma Games,kermagames,3,8
-greenhouse,Kimbal,kimbal,3,3
-greenhouse,LaunchDarkly,launchdarkly,3,33
+lever,Greenlight Financial Technology,greenlight,3,13
+ashby,ImagineArt,imagineart,3,25
 ashby,Loopio Inc.,loopio,3,14
-ashby,Merge Money Ltd.,mergemoney,3,6
-greenhouse,MinIO,minio,3,42
-greenhouse,MiQ Digital,miqdigital,3,46
-greenhouse,Momentum Financial Services Group,momentumfinancialservicesgroup,3,24
-greenhouse,NetDocuments,netdocuments,3,18
-ashby,Neural Concept,neuralconcept,3,40
 ashby,Nexus Cognitive Technologies,nexus-cognitive,3,10
 lever,OutcomesAI,outcomesai,3,5
-greenhouse,Pearl,justanswer,3,12
-greenhouse,Plative,plative,3,18
-greenhouse,Poppulo,poppulo,3,14
-ashby,Protegrity,protegrity,3,7
-ashby,Redesign Health,redesign health,3,10
+ashby,Passage,passage,3,9
+ashby,Protegrity,protegrity,3,8
+ashby,Redesign Health,redesign health,3,11
 lever,Reply,reply,3,48
-greenhouse,Sagent India,sagentindia,3,3
-greenhouse,Securly,securly13,3,10
-greenhouse,SingleStore-LinkedIn,singlestore-linkedin,3,30
-ashby,Smallest,smallest,3,3
-greenhouse,StarTree,startree,3,4
-greenhouse,Sureify,sureify,3,8
+ashby,Sieve,sieve,3,17
+greenhouse,SingleStore-LinkedIn,singlestore-linkedin,3,28
+ashby,Socure,socure,3,80
 ashby,Techtorch,techtorch,3,8
-greenhouse,Teikametrics,teikametrics,3,10
 greenhouse,Trivelta,trivelta,3,6
-lever,UltraViolet Cyber,uvcyber,3,15
+lever,UltraViolet Cyber,uvcyber,3,14
 greenhouse,Verantos,verantos,3,8
-lever,Xsolla,xsolla,3,188
-greenhouse,2K,2k,2,82
-lever,Achievers,achievers,2,16
-greenhouse,Adyen,adyen,2,243
-lever,Ajax Systems,ajax,2,180
+ashby,Wonderful,wonderful,3,129
+lever,Xsolla,xsolla,3,187
+lever,Achievers,achievers,2,15
+greenhouse,Acumen,acumen,2,8
+greenhouse,Adyen,adyen,2,233
 lever,Alif Semiconductor,alifsemi,2,11
+ashby,Allica Bank,allica-bank,2,28
 ashby,Almabase,almabase,2,2
 greenhouse,Alpaca,alpaca,2,68
 ashby,Ambient.ai,ambient.ai,2,26
-lever,Ampd Energy,ampd-energy,2,10
-ashby,Analog,analog,2,26
+lever,Ampd Energy,ampd-energy,2,11
+ashby,Analog,analog,2,28
 greenhouse,AnyDesk,anydesk,2,13
-ashby,Architect,architect,2,15
+ashby,APEXX Global,apexx,2,4
+greenhouse,APT Research,aptportfolio,2,2
 ashby,Aries.com,aries,2,6
-lever,Ashoka,ashoka,2,7
-ashby,Axelera AI,axelera,2,12
-greenhouse,Backblaze External Website,backblaze,2,36
+lever,Ashoka,ashoka,2,8
+greenhouse,Atlas HXM,atlasxhm,2,19
+ashby,Axelera AI,axelera,2,17
+greenhouse,Backblaze External Website,backblaze,2,35
+lever,Bazaarvoice,bazaarvoice,2,14
 greenhouse,Beeline Medicines,beelinemedicines,2,26
-greenhouse,BGBx,bgbx,2,48
+greenhouse,BGBx,bgbx,2,47
 ashby,billups,billups,2,13
-lever,Blood,pslove-pte,2,6
-greenhouse,Boku,boku,2,11
-greenhouse,Bradken,bradken,2,44
+lever,Blood,pslove-pte,2,7
+greenhouse,Boku,boku,2,13
+greenhouse,Bradken,bradken,2,36
 greenhouse,Brandfolder,brandfolder,2,2
-greenhouse,Bryant Park Consulting,bryantparkconsulting,2,13
-greenhouse,C3 AI,c3iot,2,87
-lever,Cambium Networks,cambiumnetworks,2,2
+greenhouse,Bryant Park Consulting,bryantparkconsulting,2,15
+greenhouse,C3 AI,c3iot,2,85
 greenhouse,Cast AI,castaigroupinc,2,32
-greenhouse,Chainguard,chainguard,2,109
 ashby,ClarityPay,claritypay,2,13
 ashby,Clueso,clueso,2,3
 greenhouse,Coeo (Website),coeo,2,4
-lever,Constantinople,cxnpl,2,10
-lever,Crypto.com,crypto,2,91
-greenhouse,DAT,datsolutions,2,34
-greenhouse,DeepFin Research,deepfinresearch,2,4
-ashby,Deepgram,deepgram,2,52
-greenhouse,Deepwatch India,deepwatchindia,2,3
-greenhouse,Definian,definian,2,7
+lever,Constantinople,cxnpl,2,11
+lever,Crypto.com,crypto,2,94
+ashby,Darkroom,darkroom,2,36
 ashby,Dehazelabs,dehazelabs,2,2
-greenhouse,DEPT®,dept,2,202
-greenhouse,Dotmatics,dotmatics,2,42
-ashby,DualEntry,dualentry,2,66
-greenhouse,EarnIn,earnin,2,26
-greenhouse,Enboarder,enboarder,2,5
-greenhouse,EOS https://app2.greenhouse.io/job_boards/4008206002/settings,eositsolutions,2,184
-greenhouse,Episode Six,episodesix,2,16
-greenhouse,Episode Six US,episodesixlinkedin,2,20
-lever,Everbridge,everbridge,2,29
-ashby,Exa,exa,2,70
-lever,Factor,factor,2,13
-greenhouse,Fastly,fastly,2,48
-greenhouse,FeverUp,feverup,2,578
-greenhouse,Figma,figma,2,147
-ashby,Fleek,fleek,2,6
-greenhouse,Forma.ai - India Campus,formaaiinc3,2,2
-greenhouse,Forward Networks,forwardnetworks,2,22
-greenhouse,Fusion Worldwide,fusionworldwide,2,34
-greenhouse,Future Standard,futurestandard,2,11
-greenhouse,Globalli,globalli,2,10
-greenhouse,Harbor,harborglobal,2,36
+ashby,DualEntry,dualentry,2,67
+lever,Everbridge,everbridge,2,25
+ashby,Fleek,fleek,2,8
+ashby,Glomopay,glomo,2,2
+ashby,Hercules,hercules,2,29
 ashby,Hippocratic AI,hippocratic ai,2,55
 greenhouse,Hudson River Trading,wehrtyou,2,86
 ashby,Hyde,hyde,2,6
-greenhouse,Hyperproof,hyperproof,2,5
-lever,Insider One,insiderone,2,113
-ashby,IRIS,irissoftwaregroup,2,45
-greenhouse,jumptrading,jumptrading,2,85
-greenhouse,Kerv,kerv,2,16
+ashby,ICEYE,iceye,2,194
+lever,Insider One,insiderone,2,112
+ashby,IRIS,irissoftwaregroup,2,35
 lever,KlearNow.ai,klearnow,2,5
-ashby,LiteLLM,litellm,2,18
-greenhouse,Lumimeds,lumimeds,2,22
-greenhouse,MariaDB plc,mariadbplc,2,28
-greenhouse,MasterControl,mastercontrol,2,8
+ashby,LiteLLM,litellm,2,17
 ashby,Maxima,maxima,2,16
-greenhouse,MerQube Inc,merqube,2,5
-ashby,Neara,neara,2,37
+ashby,Merge Money Ltd.,mergemoney,2,3
+ashby,Neara,neara,2,38
 ashby,Newform,newform,2,25
-ashby,Niural,niural,2,27
-greenhouse,North Point Technology,northpointtechnology,2,113
-ashby,Notion,notion,2,170
-greenhouse,Numerix,numerix,2,9
-greenhouse,Ocrolus Inc.,ocrolusinc,2,7
-ashby,OnHires,onhires,2,38
-ashby,Ontic,ontic,2,13
+ashby,Niural,niural,2,29
+ashby,Notion,notion,2,174
+ashby,OnHires,onhires,2,37
+ashby,Ontic,ontic,2,14
 ashby,Ontologize,ontologize,2,4
 ashby,OpenObserve Inc.,openobserve-careers,2,5
-greenhouse,orcasecurity,orcasecurity,2,13
-ashby,Oscilar,oscilar,2,24
+ashby,Oscilar,oscilar,2,25
 ashby,Parspec,parspec,2,11
-ashby,Passage,passage,2,8
-ashby,Percona,percona,2,12
-greenhouse,Ping Identity,pingidentity,2,70
-greenhouse,Planful,hostanalytics,2,10
-lever,Pocket Entertainment Corp,pocketfm,2,10
-greenhouse,Point Wild,pointwild,2,2
-greenhouse,PolyNovo,polynovo,2,21
-greenhouse,Pratham International,prathaminternational,2,4
-ashby,Provenir Inc,provenirinc,2,17
-ashby,qlub,qlub,2,30
-greenhouse,Quantiq,quantiq,2,11
-ashby,Redis,redis,2,29
+ashby,Percona,percona,2,13
+lever,Pocket Entertainment Corp,pocketfm,2,14
+ashby,Provenir Inc,provenirinc,2,14
+ashby,qlub,qlub,2,28
+ashby,Quantcast,quantcast,2,16
+ashby,Redis,redis,2,28
 lever,rePurpose Global,repurposeglobal,2,16
 lever,Revefi,revefi,2,5
-lever,"Richard Fleischman & Associates, Inc.",rfa-2,2,12
-greenhouse,Rockstar Games,rockstargames,2,16
-greenhouse,Sama,samainc,2,3
+lever,"Richard Fleischman & Associates, Inc.",rfa-2,2,13
+ashby,Rojo Integrations,rojointegrations,2,4
 ashby,SavvyMoney,savvymoney,2,13
-ashby,Secfix,secfix,2,17
+ashby,Secfix,secfix,2,18
 ashby,Shift,shift,2,12
-greenhouse,"Shorelight, LLC",shorelightllc,2,4
-ashby,Sieve,sieve,2,17
+ashby,"Sift Stack, Inc.",siftstack,2,20
 ashby,Singular,singular,2,20
+ashby,Smallest,smallest,2,2
 lever,Smarsh,smarsh,2,11
-greenhouse,Sonatus,sonatus,2,17
-lever,Sonatype,sonatype,2,13
 ashby,Supa,supa,2,3
-greenhouse,Syner-G,synerg,2,46
-greenhouse,"Take-Two Interactive Software, Inc.",taketwo,2,32
-greenhouse,Talkdesk,talkdesk2,2,38
-greenhouse,Telnyx,telnyx54,2,59
-ashby,Temporal Technologies,temporal,2,92
-ashby,Tessera Labs,tessera-labs,2,37
+lever,TEECOM,teecom,2,10
+ashby,Temporal Technologies,temporal,2,90
+ashby,Tessera Labs,tessera-labs,2,36
+ashby,The Agency Fund,the agency fund,2,5
 greenhouse,ThoughtWorks_new,abc,2,24
-ashby,Tolken,tolken,2,4
-lever,Vendavo,vendavo,2,7
 ashby,Verto,verto,2,6
-greenhouse,Verve,verve,2,36
+greenhouse,Verve,verve,2,39
+ashby,Vyn,vyn,2,2
 ashby,Wand Synthesis AI Inc,wand-ai,2,14
-lever,Yassir,Yassir,2,116
-lever,Yuno,yuno,2,7
+lever,Yassir,Yassir,2,119
+lever,Yuno,yuno,2,5
 lever,zaimler,zaimler,2,9
-ashby,ZURU,zuru,2,87
+ashby,ZURU,zuru,2,82
+greenhouse,2K,2k,1,83
 lever,32Co,32Co,1,5
-greenhouse,5CA,5ca,1,11
+greenhouse,5CA,5ca,1,9
 ashby,Abundant,abundant,1,8
 greenhouse,Accelerate People,acceleratepeople,1,1
 greenhouse,"AcuTech Group, Inc.",acutechgroupinc,1,10
@@ -723,216 +456,133 @@ lever,Addition,additionwealth,1,9
 greenhouse,Adjust,adjustjobs,1,8
 greenhouse,Affinidi,affinidi,1,6
 greenhouse,Agilisys,agilisys,1,1
-ashby,AIOS (YC W20/S21),aios,1,20
+ashby,AIOS (YC W20/S21),aios,1,21
 greenhouse,AJ Boggs/ProPower,ajboggs,1,7
-greenhouse,AKQA,akqa,1,47
 greenhouse,Alvys,alvys,1,10
-ashby,Amplitude,amplitude,1,48
-ashby,Ande,ande,1,12
-greenhouse,Anteriad,anteriad,1,7
+ashby,Amplitude,amplitude,1,47
+ashby,Ande,ande,1,10
+greenhouse,Anteriad,anteriad,1,8
 greenhouse,APAC,xebiaapac,1,1
 ashby,Apiphany,apiphany,1,7
-lever,Appen,appen-2,1,18
+greenhouse,AppDirect,appdirect,1,32
 greenhouse,AppViewX All,appviewxall,1,1
 greenhouse,AppViewX For Women - Back to Work,appviewxforwomen,1,1
-lever,Apryse,apryse,1,17
-greenhouse,APT Research,aptportfolio,1,1
-greenhouse,Archipelago Analytics Inc.,onarchipelago,1,3
-greenhouse,Arena Club,arenaclub,1,3
-greenhouse,Array,array,1,17
-greenhouse,Atlas HXM,atlasxhm,1,18
+lever,Apryse,apryse,1,18
+greenhouse,Arena Club,arenaclub,1,4
 ashby,AtoB,atob,1,7
-greenhouse,Atolls,atolls,1,10
-ashby,Avoca,avoca,1,11
+ashby,Avoca,avoca,1,10
 greenhouse,B12,b12,1,4
-lever,Bazaarvoice,bazaarvoice,1,11
 greenhouse,Beacon Funding,beaconfunding,1,3
+greenhouse,Bestzyme,bestzyme,1,2
 lever,BioCatch,biocatch,1,13
 greenhouse,"Biorasi, LLC",biorasillc,1,3
 greenhouse,Blueshift,blueshift,1,1
 greenhouse,Bluevine - India,bluevineindia,1,1
-greenhouse,Brave,brave,1,9
+greenhouse,Boomi,boomilp,1,43
+greenhouse,Brave,brave,1,11
 greenhouse,bswift India,bswiftindia,1,1
 greenhouse,Bugcrowd,bugcrowd,1,11
 greenhouse,Built In,builtin,1,5
 lever,Caliza,caliza-financial-technologies,1,17
 ashby,Careway Health,careway,1,3
 lever,Cascade Climate,cascade-climate,1,2
-greenhouse,Catawiki,catawiki,1,35
+greenhouse,Catawiki,catawiki,1,30
 greenhouse,Celigo,celigo,1,15
 ashby,Chainalysis,chainalysis-careers,1,50
+greenhouse,Chainguard,chainguard,1,104
 ashby,Clipbook,clipbook,1,17
-lever,Coates Group,coatesgroup,1,17
-greenhouse,Cockroach Labs,cockroachlabs,1,12
-greenhouse,Coefficient,coefficient,1,6
 greenhouse,Convoso,convoso,1,6
-greenhouse,Cowbell Cyber Inc.,cowbellcyber,1,3
 ashby,Credo.AI,credo.ai,1,8
-greenhouse,Cresta,cresta,1,84
-ashby,Current,current-advisors,1,108
-ashby,Cygnify,cygnify,1,57
-ashby,d-Matrix,d-matrix,1,38
-greenhouse,Da Vinci,davinciderivatives,1,16
+ashby,Current,current-advisors,1,106
+ashby,d-Matrix,d-matrix,1,37
 greenhouse,DataHub,acryldata,1,3
-ashby,Delinea,delinea,1,77
-greenhouse,Domino Data Lab,dominodatalab,1,16
+ashby,Deepgram,deepgram,1,40
+ashby,Delinea,delinea,1,74
+greenhouse,Domino Data Lab,dominodatalab,1,15
 lever,doola,doola,1,7
-greenhouse,DoorDash High Volume,high-volume,1,229
-ashby,DuckDuckGo,duck-duck-go,1,10
-greenhouse,Duolingo,duolingo,1,54
-greenhouse,EBANX,ebanx,1,35
+ashby,DuckDuckGo,duck-duck-go,1,8
 greenhouse,EdgeConneX,edgeconnex,1,16
-greenhouse,"Employment Opportunities at BuzzFeed, Inc.",buzzfeed,1,2
+ashby,Emerald AI,emerald-ai,1,9
+greenhouse,"Employment Opportunities at BuzzFeed, Inc.",buzzfeed,1,4
+greenhouse,Enboarder,enboarder,1,5
 ashby,Encord,encord,1,32
-greenhouse,"ePlus Technology, inc.",eplusinc,1,53
-greenhouse,EQT Group,eqtpartners,1,13
-greenhouse,Evolver,evolver,1,20
-greenhouse,Extenteam Client Roles,extenteam,1,17
-greenhouse,Failte GH - Main Company,failte,1,10
-greenhouse,Fieldwire,fieldwire,1,23
-greenhouse,Financial Technology Partners,financialtechnologypartners,1,23
-greenhouse,Fluxon,fluxon,1,15
-greenhouse,Fospha,fosphamarketing,1,14
+ashby,Exa,exa,1,73
+ashby,fal,fal-ai,1,51
 ashby,Fourier,fourier,1,4
-lever,Foxit,foxitsoftware,1,7
-greenhouse,GCI Health,gcihealth,1,4
+lever,Foxit,foxitsoftware,1,5
 ashby,Genera,genera,1,4
-greenhouse,GenScript/ProBio,genscript,1,85
-greenhouse,Get Well Network,getwellnetwork,1,1
 ashby,Giga,gigaml,1,32
-greenhouse,Girl Effect,girleffect,1,7
-ashby,Goodstack,goodstack,1,8
-greenhouse,Grafana Labs,grafanalabs,1,139
+ashby,Goodstack,goodstack,1,11
 ashby,Granica,granica,1,11
 ashby,Gratia,gratia,1,5
 ashby,Gritt Robotics Inc,gritt,1,18
 ashby,GRVT TECHNOLOGIES,grvt,1,14
 lever,H1,h1,1,15
-ashby,Harrison.ai,harrison.ai,1,8
-greenhouse,Hasbro,hasbro,1,94
-greenhouse,Hootsuite,hootsuite,1,18
-greenhouse,HubSpot,hubspotjobs,1,141
+ashby,Harrison.ai,harrison.ai,1,7
 lever,IDMWORKS,idmworks,1,7
-lever,IDT,idt,1,104
-greenhouse,IMC Sandbox,imcsandbox33,1,9
-greenhouse,Impinj,impinjexternal,1,18
-lever,Incorta,incorta,1,2
-greenhouse,indie,indiesemiconductor,1,24
-ashby,interface.ai,interface-ai,1,12
-lever,Ionic Partners,Ionicpartners,1,6
-greenhouse,itd,itd,1,31
-greenhouse,Iterative Health,iterativehealth,1,57
-greenhouse,jamf,jamf,1,30
-lever,Jeeves,tryjeeves,1,79
-greenhouse,just-global,just-global,1,2
-greenhouse,Karat,karat,1,11
-greenhouse,kardfinancialinc,kardfinancialinc,1,6
-greenhouse,kayzen,kayzen,1,10
+lever,IDT,idt,1,103
+lever,Incorta,incorta,1,3
+ashby,interface.ai,interface-ai,1,20
+lever,Jeeves,tryjeeves,1,90
+ashby,Jellyfish,jellyfishcareers,1,47
 lever,Ketch,Ketch,1,4
 ashby,Kognitos,kognitos,1,3
-ashby,Kraken,kraken.com,1,93
-greenhouse,Labelbox,labelbox,1,13
+ashby,Kraken,kraken.com,1,95
 lever,Lever Implementation Training Environment,leverdemo-8,1,430
-greenhouse,Liberis,liberis,1,24
-greenhouse,Lighthouse,lighthouse,1,29
-greenhouse,"ListEngage, LLC",listengagellc,1,8
 ashby,Madhive,madhive,1,6
-ashby,Masabi,masabi,1,11
+ashby,Manifest Law,manifest-law,1,3
+ashby,Masabi,masabi,1,17
 ashby,Maxima Consulting,maxima-consulting,1,2
-greenhouse,MDB General Referrals,mdbgeneralreferrals,1,4
-greenhouse,Media Arts Lab,mediaartslab,1,6
 ashby,Mem0,mem0,1,1
-greenhouse,MENA Consultant,menaconsultant,1,49
-greenhouse,Mesh,mesh,1,22
-ashby,Mesh,mesh,1,22
-ashby,Meter,meter,1,63
-greenhouse,mintel,mintel,1,26
-greenhouse,Modus Create,moduscreate,1,16
-greenhouse,Moloco,moloco,1,50
-greenhouse,Moniepoint,moniepoint,1,67
-greenhouse,Myers-Holum,mhi,1,10
-greenhouse,NextGen Ventures,nextgenventures,1,11
-greenhouse,nextiva,nextiva,1,15
-greenhouse,Nirmata,nirmata,1,2
-ashby,Nirvana Insurance,nirvana,1,9
-lever,Novaspace,novaspace,1,15
-ashby,Novo,novo,1,2
-greenhouse,Nozomi Networks,nozominetworks,1,24
-greenhouse,Nysonian,nysonian,1,27
-ashby,OBRIO,obrio,1,8
-greenhouse,Office Hours,officehours,1,6
+ashby,Mesh,mesh,1,25
+ashby,Meter,meter,1,61
+ashby,Mistral,mistral.ai,1,269
+ashby,Nirvana Insurance,nirvana,1,8
+lever,Novaspace,novaspace,1,19
+ashby,Novo,novo,1,3
+ashby,OBRIO,obrio,1,3
 greenhouse,OMP Careers,efihr,1,35
-ashby,OnePay,oneapp,1,34
-ashby,Overview Corporation,overview,1,69
-greenhouse,Ownwell,ownwell,1,12
-ashby,Panoptyc,panoptyc,1,3
+ashby,OnePay,oneapp,1,31
+ashby,Overview Corporation,overview,1,73
+ashby,Panoptyc,panoptyc,1,4
 ashby,Parker Group Inc,parker,1,13
-ashby,Paxos,paxos,1,26
-ashby,Pear VC,pear-vc,1,110
-greenhouse,Performio,performio,1,1
-greenhouse,Phizenix,phizenix,1,16
-greenhouse,Phoeniqs Technologies,phoenixtechnologiesag,1,11
-greenhouse,"Picarro, Inc",picarroinc,1,19
-greenhouse,Pippin Technologies India,pippintitleindia,1,1
-greenhouse,Piston Technologies,pistontechnologies,1,5
-greenhouse,platformsh,platformsh,1,8
+ashby,Paxos,paxos,1,25
+ashby,Pear VC,pear-vc,1,107
 ashby,pod network,pod-network,1,3
-greenhouse,"Praxis Precision Medicines, Inc.",praxisprecisionmedicines,1,143
+ashby,Prelude,prelude,1,14
 lever,Propel Software Solutions,propelsoftware,1,1
-greenhouse,Prophecy,prophecysimpledatalabs,1,4
-greenhouse,Pump.co,pumpcareers,1,19
-lever,RapidAI,rapidai,1,10
 ashby,Raspberry AI,raspberry,1,12
-greenhouse,Remote Woman,remotewoman,1,6
-ashby,Retell AI,retell-ai,1,20
 ashby,RevenueBase Inc,revenuebase-inc,1,6
 lever,Revinate,revinate,1,8
-ashby,Rojo Integrations,rojointegrations,1,3
-greenhouse,ROLLER,roller,1,19
-ashby,Rox Data Corp,rox-data-corp,1,39
+ashby,Rox Data Corp,rox-data-corp,1,41
 ashby,Runbook,runbook,1,7
 ashby,Sardine,sardine,1,40
-greenhouse,Scale AI,scaleai,1,166
-ashby,Sensor Tower,sensor-tower,1,73
+ashby,Sensor Tower,sensor-tower,1,77
 ashby,Sentient,sentient,1,3
 lever,Serotonin,serotonin,1,2
-greenhouse,SFOX,sfox,1,1
-lever,Shakudo,shakudo,1,11
-ashby,"Sift Stack, Inc.",siftstack,1,20
+lever,Shakudo,shakudo,1,10
 lever,Skio,skio,1,3
-greenhouse,Smartly,smartlyio,1,72
 ashby,Sofar Ocean,sofarocean,1,7
+lever,Sonatype,sonatype,1,12
 ashby,Soulside AI,soulside ai,1,6
 lever,Spin Technology,spinai,1,9
-lever,Spotify,spotify,1,91
-ashby,SpotOn,spoton,1,77
-greenhouse,Springboard,springboardmentors,1,9
+lever,Spotify,spotify,1,98
+ashby,SpotOn,spoton,1,69
 ashby,Statisfy,statisfy,1,1
-greenhouse,Strata Information Group,stratainformationgroup,1,10
 ashby,Summation,summation,1,7
-lever,SunSource,sunsrce,1,254
+lever,SunSource,sunsrce,1,256
 ashby,Symmetry AI,symmetry,1,3
-greenhouse,Systemiq,systemiq,1,12
-greenhouse,Talon.One,talonone,1,27
 lever,Tandems,tandems,1,1
-lever,TEECOM,teecom,1,10
-ashby,Terac,terac,1,62
-ashby,The Agency Fund,the agency fund,1,5
-greenhouse,The Trade Desk,thetradedesk,1,118
-greenhouse,THG Ingenuity,thgingenuity,1,44
-lever,TowardJobs,usasurveyjob,1,1560
-greenhouse,TRG Screen,trgscreen,1,9
-lever,Unlimit,unlimit,1,50
-greenhouse,Vercel,vercel,1,86
-ashby,Verse Medical,versemedical,1,30
+lever,TowardJobs,usasurveyjob,1,1557
+lever,Unlimit,unlimit,1,47
+ashby,Verse Medical,versemedical,1,31
 ashby,Vinci,vinci,1,40
-greenhouse,VML MAP,map,1,38
-ashby,Vyn,vyn,1,1
+lever,Viseven,viseven,1,35
 greenhouse,Wall Street Prep,wallstreetprep,1,14
 ashby,Wispr Flow,wispr-flow,1,30
-greenhouse,Workato,workato,1,53
-greenhouse,Workera AI,workera,1,1
+greenhouse,Workera AI,workera,1,2
 lever,Xage Security,xage-security,1,10
-greenhouse,Xometry Europe,xometryeurope,1,44
-lever,Zadara,Zadara,1,8
+greenhouse,Xometry Europe,xometryeurope,1,46
+lever,Z1 Tech,z1tech,1,6
+lever,Zadara,Zadara,1,9
 ashby,Zapier,zapier,1,9
